@@ -1,1 +1,0 @@
-# secure-healthcare-claims-pipeline
